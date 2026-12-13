@@ -1,0 +1,37 @@
+{
+  "name": "clear-reddit-posts",
+  "version": "0.2.0",
+  "description": "Chrome extension that deletes your own posts in a subreddit.",
+  "keywords": [
+    "chrome-extension",
+    "reddit",
+    "delete-posts",
+    "manifest-v3"
+  ],
+  "homepage": "https://github.com/jmgibson1976/ClearRedditPosts#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmgibson1976/ClearRedditPosts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jmgibson1976/ClearRedditPosts/issues"
+  },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "testEnvironmentOptions": {
+      "url": "https://www.reddit.com/r/sample/"
+    },
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ]
+  }
+}
